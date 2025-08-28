@@ -1,0 +1,11 @@
+{
+  "name": "Python with PyQt5, pandas, numpy",
+  "image": "mcr.microsoft.com/devcontainers/python:3.10",
+  "features": {},
+  "postCreateCommand": "pip install pyqt5 pandas numpy",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
+    }
+  }
+}
